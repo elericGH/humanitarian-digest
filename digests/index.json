@@ -1564,5 +1564,14 @@
     "filename": "humanitarian-update-daily-2026-11-30.md",
     "preview": "Myanmar: air raids kill at least 70 civilians. Al Jazeera, citing AP, reports the military struck a wedding venue near displacement camps and a",
     "hasAustralianAlert": false
+  },
+  {
+    "id": "2026-12-01-daily",
+    "date": "2026-12-01",
+    "type": "daily",
+    "title": "Daily Update — Tuesday, 1 December 2026",
+    "filename": "humanitarian-update-daily-2026-12-01.md",
+    "preview": "Australia's bilateral and security agreements with Fiji and Vanuatu have come into force over the past fortnight. Fiji's defence alliance with",
+    "hasAustralianAlert": true
   }
 ]
