@@ -1609,5 +1609,14 @@
     "filename": "humanitarian-update-daily-2026-12-05.md",
     "preview": "Ex-cyclone Xavier re-forms near Tuvalu/Fiji. The Fiji Meteorological Service calls the re-formation of an ex-cyclone a rare event. Xavier, which",
     "hasAustralianAlert": false
+  },
+  {
+    "id": "2026-12-06-daily",
+    "date": "2026-12-06",
+    "type": "daily",
+    "title": "Daily Update — Sunday, 6 December 2026",
+    "filename": "humanitarian-update-daily-2026-12-06.md",
+    "preview": "RNZ reports the death toll from unrest that broke out this week in Indonesia's Papua region has reached 62, per national police: 54 civilians, two military",
+    "hasAustralianAlert": false
   }
 ]
