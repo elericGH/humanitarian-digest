@@ -1618,5 +1618,14 @@
     "filename": "humanitarian-update-daily-2026-12-06.md",
     "preview": "RNZ reports the death toll from unrest that broke out this week in Indonesia's Papua region has reached 62, per national police: 54 civilians, two military",
     "hasAustralianAlert": false
+  },
+  {
+    "id": "2026-12-07-daily",
+    "date": "2026-12-07",
+    "type": "daily",
+    "title": "Daily Update — Monday, 7 December 2026",
+    "filename": "humanitarian-update-daily-2026-12-07.md",
+    "preview": "An Australian citizen was among nine people killed in a Sunday attack on a copper-gold mining camp in Pakistan, according to Al Jazeera, which",
+    "hasAustralianAlert": true
   }
 ]
