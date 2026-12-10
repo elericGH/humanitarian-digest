@@ -1654,5 +1654,14 @@
     "filename": "humanitarian-update-daily-2026-12-10.md",
     "preview": "Tokelau severe weather advisory. RNZ reports (10 Dec, 04:54 AEDT) that Tokelau's Meteorological Service has advised people on the atolls against going to sea in",
     "hasAustralianAlert": false
+  },
+  {
+    "id": "2026-12-11-daily",
+    "date": "2026-12-11",
+    "type": "daily",
+    "title": "Daily Update — Friday, 11 December 2026",
+    "filename": "humanitarian-update-daily-2026-12-11.md",
+    "preview": "Tonga's nationwide State of Emergency over drought remains in force; safe drinking water is the principal concern for remote and outer-island",
+    "hasAustralianAlert": false
   }
 ]
