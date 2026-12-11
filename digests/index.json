@@ -1663,5 +1663,14 @@
     "filename": "humanitarian-update-daily-2026-12-11.md",
     "preview": "Tonga's nationwide State of Emergency over drought remains in force; safe drinking water is the principal concern for remote and outer-island",
     "hasAustralianAlert": false
+  },
+  {
+    "id": "2026-12-12-daily",
+    "date": "2026-12-12",
+    "type": "daily",
+    "title": "Daily Update — Saturday, 12 December 2026",
+    "filename": "humanitarian-update-daily-2026-12-12.md",
+    "preview": "Papua New Guinea water crisis. RNZ Pacific reports that Port Moresby had some rain this week but remains at risk of a drinking water",
+    "hasAustralianAlert": false
   }
 ]
