@@ -1672,5 +1672,14 @@
     "filename": "humanitarian-update-daily-2026-12-12.md",
     "preview": "Papua New Guinea water crisis. RNZ Pacific reports that Port Moresby had some rain this week but remains at risk of a drinking water",
     "hasAustralianAlert": false
+  },
+  {
+    "id": "2026-12-13-daily",
+    "date": "2026-12-13",
+    "type": "daily",
+    "title": "Daily Update — Sunday, 13 December 2026",
+    "filename": "humanitarian-update-daily-2026-12-13.md",
+    "preview": "Tropical Cyclone Yani strengthens near Tokelau and the Northern Cook Islands. RNZ Pacific reports Yani has strengthened to a",
+    "hasAustralianAlert": false
   }
 ]
