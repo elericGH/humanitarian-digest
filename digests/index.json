@@ -1681,5 +1681,14 @@
     "filename": "humanitarian-update-daily-2026-12-13.md",
     "preview": "Tropical Cyclone Yani strengthens near Tokelau and the Northern Cook Islands. RNZ Pacific reports Yani has strengthened to a",
     "hasAustralianAlert": false
+  },
+  {
+    "id": "2026-12-14-daily",
+    "date": "2026-12-14",
+    "type": "daily",
+    "title": "Daily Update — Monday, 14 December 2026",
+    "filename": "humanitarian-update-daily-2026-12-14.md",
+    "preview": "Tropical Cyclone Yani has strengthened to Category 3 and entered Cook Islands waters. RNZ Pacific reports maximum sustained winds of about 120 km/h",
+    "hasAustralianAlert": false
   }
 ]
