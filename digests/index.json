@@ -1690,5 +1690,14 @@
     "filename": "humanitarian-update-daily-2026-12-14.md",
     "preview": "Tropical Cyclone Yani has strengthened to Category 3 and entered Cook Islands waters. RNZ Pacific reports maximum sustained winds of about 120 km/h",
     "hasAustralianAlert": false
+  },
+  {
+    "id": "2026-12-15-daily",
+    "date": "2026-12-15",
+    "type": "daily",
+    "title": "Daily Update — Tuesday, 15 December 2026",
+    "filename": "humanitarian-update-daily-2026-12-15.md",
+    "preview": "— Pacific & Asia-Pacific Cyclone Yani threatens the Northern Cook Islands. RNZ reports Severe Tropical Cyclone Yani had strengthened to Category 3 on",
+    "hasAustralianAlert": false
   }
 ]
