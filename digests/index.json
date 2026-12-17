@@ -1717,5 +1717,14 @@
     "filename": "humanitarian-update-daily-2026-12-17.md",
     "preview": "Tropical Cyclone Yani has weakened to Category 1 and is moving north through the waters of the Northern Cook Islands. At 1am NZ time on 17 December",
     "hasAustralianAlert": false
+  },
+  {
+    "id": "2026-12-18-daily",
+    "date": "2026-12-18",
+    "type": "daily",
+    "title": "Daily Update — Friday, 18 December 2026",
+    "filename": "humanitarian-update-daily-2026-12-18.md",
+    "preview": "Tonga's drought state of emergency has been extended until January (headline only), per RNZ Pacific.",
+    "hasAustralianAlert": false
   }
 ]
