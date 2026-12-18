@@ -1726,5 +1726,14 @@
     "filename": "humanitarian-update-daily-2026-12-18.md",
     "preview": "Tonga's drought state of emergency has been extended until January (headline only), per RNZ Pacific.",
     "hasAustralianAlert": false
+  },
+  {
+    "id": "2026-12-19-daily",
+    "date": "2026-12-19",
+    "type": "daily",
+    "title": "Daily Update — Saturday, 19 December 2026",
+    "filename": "humanitarian-update-daily-2026-12-19.md",
+    "preview": "Australian Defence Force delivers drought relief water to Tonga. RNZ reports (18 Dec) that Tonga's drought state of emergency has been renewed, the",
+    "hasAustralianAlert": true
   }
 ]
