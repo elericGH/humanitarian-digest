@@ -1735,5 +1735,14 @@
     "filename": "humanitarian-update-daily-2026-12-19.md",
     "preview": "Australian Defence Force delivers drought relief water to Tonga. RNZ reports (18 Dec) that Tonga's drought state of emergency has been renewed, the",
     "hasAustralianAlert": true
+  },
+  {
+    "id": "2026-12-20-daily",
+    "date": "2026-12-20",
+    "type": "daily",
+    "title": "Daily Update — Sunday, 20 December 2026",
+    "filename": "humanitarian-update-daily-2026-12-20.md",
+    "preview": "Fiji's Prime Minister Sitiveni Rabuka has extended the national state of disaster by 30 days, to 16 January, because of the",
+    "hasAustralianAlert": false
   }
 ]
