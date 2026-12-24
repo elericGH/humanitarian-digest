@@ -1780,5 +1780,14 @@
     "filename": "humanitarian-update-daily-2026-12-24.md",
     "preview": "Tropical Cyclone Zita forms north of French Polynesia. The Nadi tropical cyclone centre has issued a marine warning but no land",
     "hasAustralianAlert": false
+  },
+  {
+    "id": "2026-12-25-daily",
+    "date": "2026-12-25",
+    "type": "daily",
+    "title": "Daily Update — Friday, 25 December 2026",
+    "filename": "humanitarian-update-daily-2026-12-25.md",
+    "preview": "RNZ reports that as many as eight in 10 people in the Northern Mariana Islands could soon rely on a government-funded",
+    "hasAustralianAlert": false
   }
 ]
