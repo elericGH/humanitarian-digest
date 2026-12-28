@@ -1816,5 +1816,14 @@
     "filename": "humanitarian-update-daily-2026-12-28.md",
     "preview": "RNZ begins a three-part series saying the Pacific has become a major highway for international drug syndicates targeting New Zealand and Australia.",
     "hasAustralianAlert": false
+  },
+  {
+    "id": "2026-12-29-daily",
+    "date": "2026-12-29",
+    "type": "daily",
+    "title": "Daily Update — Tuesday, 29 December 2026",
+    "filename": "humanitarian-update-daily-2026-12-29.md",
+    "preview": "RNZ Pacific reports on post-Typhoon Sinlaku power prices hitting businesses in the Marianas (headline only).",
+    "hasAustralianAlert": false
   }
 ]
