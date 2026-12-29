@@ -1825,5 +1825,14 @@
     "filename": "humanitarian-update-daily-2026-12-29.md",
     "preview": "RNZ Pacific reports on post-Typhoon Sinlaku power prices hitting businesses in the Marianas (headline only).",
     "hasAustralianAlert": false
+  },
+  {
+    "id": "2026-12-30-daily",
+    "date": "2026-12-30",
+    "type": "daily",
+    "title": "Daily Update — Wednesday, 30 December 2026",
+    "filename": "humanitarian-update-daily-2026-12-30.md",
+    "preview": "RNZ Pacific reports that Tonga has brought in rules for New Year's Eve fireworks amid El Niño conditions (headline only)",
+    "hasAustralianAlert": false
   }
 ]
