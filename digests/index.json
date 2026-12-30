@@ -1834,5 +1834,14 @@
     "filename": "humanitarian-update-daily-2026-12-30.md",
     "preview": "RNZ Pacific reports that Tonga has brought in rules for New Year's Eve fireworks amid El Niño conditions (headline only)",
     "hasAustralianAlert": false
+  },
+  {
+    "id": "2026-12-31-daily",
+    "date": "2026-12-31",
+    "type": "daily",
+    "title": "Daily Update — Thursday, 31 December 2026",
+    "filename": "humanitarian-update-daily-2026-12-31.md",
+    "preview": "RNZ Pacific reports that evacuation orders have been lifted on Hawaiʻiʻs Big Island after a brush fire in North Kona. The Hawaiʻi County Civil Defense Agency",
+    "hasAustralianAlert": false
   }
 ]
