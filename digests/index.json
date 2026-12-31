@@ -1843,5 +1843,14 @@
     "filename": "humanitarian-update-daily-2026-12-31.md",
     "preview": "RNZ Pacific reports that evacuation orders have been lifted on Hawaiʻiʻs Big Island after a brush fire in North Kona. The Hawaiʻi County Civil Defense Agency",
     "hasAustralianAlert": false
+  },
+  {
+    "id": "2027-01-01-daily",
+    "date": "2027-01-01",
+    "type": "daily",
+    "title": "Daily Update — Friday, 1 January 2027",
+    "filename": "humanitarian-update-daily-2027-01-01.md",
+    "preview": "American Samoa: RNZ reports the use of firearms by American Samoan police is under investigation after a fatal Christmas Day incident at Tafuna",
+    "hasAustralianAlert": false
   }
 ]
