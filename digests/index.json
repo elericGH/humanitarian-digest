@@ -1852,5 +1852,14 @@
     "filename": "humanitarian-update-daily-2027-01-01.md",
     "preview": "American Samoa: RNZ reports the use of firearms by American Samoan police is under investigation after a fatal Christmas Day incident at Tafuna",
     "hasAustralianAlert": false
+  },
+  {
+    "id": "2027-01-02-daily",
+    "date": "2027-01-02",
+    "type": "daily",
+    "title": "Daily Update — Saturday, 2 January 2027",
+    "filename": "humanitarian-update-daily-2027-01-02.md",
+    "preview": "Floods and landslides over the New Year have affected at least six provinces in Indonesia, with at least five people killed, according to Al",
+    "hasAustralianAlert": false
   }
 ]
